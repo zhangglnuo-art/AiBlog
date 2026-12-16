@@ -65,6 +65,12 @@ export const FRIEND_LINKS: FriendLink[] = [
     desc: 'AI 前沿资讯、工具与精选资源',
   },
   {
+    name: 'AI Plus 订阅',
+    href: 'https://aiplussub.com/',
+    desc: '海外 AI 会员订阅与充值服务',
+    nofollow: true,
+  },
+  {
     name: 'Claude 代订阅',
     href: 'https://aidingyue.net/',
     desc: 'Claude Pro / Max 代订阅与礼品卡，官方邮件直发',
