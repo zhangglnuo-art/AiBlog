@@ -178,6 +178,8 @@ const jobs = [
   { in: 'public/covers/reciprocal-rank-fusion.svg', out: 'public/covers/reciprocal-rank-fusion.png', w: 1200, h: 675 },
   { in: 'public/covers/llm-comparison-2026-q4.svg', out: 'public/covers/llm-comparison-2026-q4.png', w: 1200, h: 675 },
   { in: 'public/covers/rag-retrieval-architecture-guide.svg', out: 'public/covers/rag-retrieval-architecture-guide.png', w: 1200, h: 675 },
+  { in: 'public/covers/ai-coding-workflow-2026.svg', out: 'public/covers/ai-coding-workflow-2026.png', w: 1200, h: 675 },
+  { in: 'public/covers/llm-api-cost-optimization-guide.svg', out: 'public/covers/llm-api-cost-optimization-guide.png', w: 1200, h: 675 },
   // 品牌 logo（Organization 结构化数据用）与 iOS 桌面图标
   { in: 'scripts/og-source/logo.svg', out: 'public/logo.png', w: 512, h: 512 },
   { in: 'scripts/og-source/logo.svg', out: 'public/apple-touch-icon.png', w: 180, h: 180 },
